@@ -10,7 +10,7 @@ Verified on 8 November 2026. This is a completed local website prepared for hand
 - The research group identifies her as a PhD student at Université Côte d’Azur, with supervisors **Tony Jin and Mathias Albert**: <https://sites.google.com/view/inphyni-theoretical-physics/people>.
 - Institute overview and institutional affiliation: <https://inphyni.univ-cotedazur.eu/>.
 
-The biography and research-interest list are editorial summaries of these records, the supplied research proposal and the two paper abstracts. The CV uses only these verified or user-supplied facts, in the supplied academic LaTeX style. Search results belonging to the computer scientist with the same name at UT Dallas were excluded.
+The biography draws on these records, the supplied research proposal and the two papers. The research-interest list reflects Shiyi’s November 2026 description of the questions she wants to pursue. The CV uses only these verified or user-supplied facts, in the supplied academic LaTeX style. Search results belonging to the computer scientist with the same name at UT Dallas were excluded.
 
 ## User-supplied academic CV
 
@@ -36,7 +36,7 @@ Source: `Projet de thèse.pdf`, four pages, supplied privately as an early PhD d
 - Comparisons involving Anderson models, random unitary circuits, entanglement and possible universality classes are proposed research directions. They have not been presented as completed results or additional publications.
 - Proposed techniques are not treated as evidence of demonstrated skills. Page 4 is the proposal’s bibliography, not Shiyi’s own publication list.
 
-Factual background and editorial wording for the biography and research interests are derived from these sources. The reference PDFs have not been copied into the public website output.
+The proposal provides the scientific background for the account of the doctorate. The reference PDFs have not been copied into the public website output.
 
 ## French CV
 
