@@ -140,11 +140,32 @@ def supervisor_line(entry: dict) -> str:
     return f'<p class="cv-entry-meta">{escape(text)}.</p>'
 
 
+def read_website_profile(path: Path) -> dict[str, str]:
+    # The editable profile uses section headings, paragraphs, bold text and a keyword list.
+    _, *sections = re.split(r"^## (.+)$", path.read_text(encoding="utf-8"), flags=re.MULTILINE)
+    content = {title.strip(): body.strip() for title, body in zip(sections[::2], sections[1::2])}
+    for title in ("About me", "Research Interests", "Keywords"):
+        if title not in content:
+            raise ValueError(f"{path.name} requires a '## {title}' heading.")
+    return content
+
+
+def render_paragraphs(text: str) -> str:
+    paragraphs = []
+    for paragraph in re.split(r"\n[ \t]*\n", text):
+        if paragraph.strip():
+            plain_text = escape(" ".join(line.strip() for line in paragraph.splitlines()))
+            formatted = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", plain_text)
+            paragraphs.append(f"<p>{formatted}</p>")
+    return "\n".join(paragraphs)
+
+
 def build(base_path: str = "") -> None:
     if base_path and not re.fullmatch(r"/[A-Za-z0-9._/-]+", base_path):
         raise ValueError("The base path must be a URL path such as /my-repository.")
     base_path = base_path.rstrip("/")
     profile = json.loads((ROOT / "data/profile.json").read_text(encoding="utf-8"))
+    website_profile = read_website_profile(ROOT / "data/website-profile.md")
     papers = sorted(
         json.loads((ROOT / "data/publications.json").read_text(encoding="utf-8")),
         key=lambda paper: paper["published"], reverse=True,
@@ -159,8 +180,14 @@ def build(base_path: str = "") -> None:
         shutil.copytree(ROOT / "files", output / "files", dirs_exist_ok=True)
     (output / "publications").mkdir(exist_ok=True)
     (output / ".nojekyll").touch()
-    paragraphs = "\n".join(f'<p>{escape(paragraph)}</p>' for paragraph in profile["bio"])
-    interests = "\n".join(f'<li>{escape(interest)}</li>' for interest in profile["interests"])
+    paragraphs = render_paragraphs(website_profile["About me"])
+    research_motivation = render_paragraphs(website_profile["Research Interests"])
+    keyword_items = "\n".join(
+        f"<li>{escape(line.removeprefix('- '))}</li>"
+        for line in website_profile["Keywords"].splitlines() if line.strip()
+    )
+    if keyword_items:
+        research_motivation += f'<h3>Keywords</h3><ul class="research-list">{keyword_items}</ul>'
     personal = profile.get("outside_physics", {})
     personal_paragraphs = "\n".join(f'<p>{escape(paragraph)}</p>' for paragraph in personal.get("paragraphs", []))
     personal_links = ' · '.join(
@@ -182,8 +209,8 @@ def build(base_path: str = "") -> None:
     home = f'''<header class="page-header"><h1>About me</h1></header>
       <div class="intro">{paragraphs}</div>
       <section class="section-block" aria-labelledby="research-interests">
-        <h2 id="research-interests">Research interests</h2>
-        <ul class="research-list">{interests}</ul>
+        <h2 id="research-interests">Research Interests</h2>
+        <div class="research-motivation">{research_motivation}</div>
       </section>
       <section class="section-block selected-publications" aria-labelledby="recent-publication">
         <h2 id="recent-publication">Recent publication</h2>
@@ -262,7 +289,8 @@ def build(base_path: str = "") -> None:
     download = '<div class="cv-downloads">' + ''.join(downloads) + '</div>' if downloads else ''
     cv = f'''<header class="page-header"><h1>CV</h1>{download}</header>
       <section class="section-block" aria-labelledby="cv-research">
-        <h2 id="cv-research">Research interests</h2><p>{escape(profile['bio'][1])}</p>
+        <h2 id="cv-research">Research Interests</h2>
+        <div class="research-motivation">{research_motivation}</div>
       </section>
       <section class="section-block" aria-labelledby="cv-education">
         <h2 id="cv-education">Education</h2>{''.join(education)}

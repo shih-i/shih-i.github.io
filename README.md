@@ -96,7 +96,8 @@ The regular preview uses an empty prefix. No hostname is hard-coded into the sit
 
 | Path | Purpose |
 | --- | --- |
-| `data/profile.json` | English biography, education, research experience, languages and contact information |
+| `data/website-profile.md` | Editable biography, research interests and keywords for the website |
+| `data/profile.json` | English CV data, education, research experience, languages and contact information |
 | `data/profile.fr.json` | French CV wording; keep its facts consistent with the English version |
 | `data/publications.json` | Shared titles, authors, journal information, DOI and arXiv identifiers |
 | `data/conferences.json` | Conference and scientific school dates, locations, participation and official links |
@@ -113,6 +114,13 @@ The regular preview uses an empty prefix. No hostname is hard-coded into the sit
 The site has **About**, **Publications**, **Conferences** and **CV** pages. There is no Teaching page. The CVs omit private tutoring and physics/technical skills lists, retaining Languages. Expected PhD completion is October 2027.
 
 ## 6. Maintain the site
+
+Edit [the website profile](data/website-profile.md) for changes to the About me,
+Research Interests or Keywords text. Keep the three section headings, write
+paragraphs separated by a blank line, use `**bold**` for emphasis, and start each
+keyword with `- `. Saving the file refreshes the local preview. To publish from
+GitHub, open the file in the repository, click the pencil to edit it, and
+commit the change to `main`. GitHub Pages rebuilds after the commit.
 
 Edit the JSON files or ask Codex to make a change, then build or refresh the preview. Preserve publication author order. Each paper’s `published` date determines ordering; paper links and BibTeX exports are generated from its metadata.
 

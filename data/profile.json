@@ -21,11 +21,6 @@
   "photo": "assets/shiyi.jpg",
   "photo_alt": "Portrait of Shiyi Wei outdoors",
   "description": "Shiyi Wei is a PhD student in theoretical physics at Université Côte d’Azur and INPHYNI studying transport and fluctuations in noisy quantum many-body systems.",
-  "bio": [
-    "I am a PhD student in theoretical physics at Université Côte d’Azur, based at the Institut de Physique de Nice (INPHYNI). I started my PhD in November 2024, supervised by Mathias Albert with Tony Jin as co-supervisor.",
-    "I work in nonequilibrium statistical physics. In my doctoral research, I use noisy quantum models of diffusing particles, including exclusion and inclusion processes, to study how likely it is to observe an atypical density profile or particle current. I want to understand when different microscopic models share the same fluctuation laws at large scales and how symmetry and hydrodynamics can explain that universality.",
-    "Before my PhD, I studied physics at École Normale Supérieure in Paris, including the ICFP master's programme in the Quantum Physics track. I previously studied mathematics and physics at Sorbonne Université."
-  ],
   "interests": [
     "Nonequilibrium dynamics of noisy quantum many-body systems",
     "Large deviations of density and current",
