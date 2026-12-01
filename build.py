@@ -73,6 +73,33 @@ def publication(paper: dict, profile: dict, root: str, heading: str = "h3") -> s
     </li>'''
 
 
+def event_dates(start: date, end: date) -> str:
+    if start == end:
+        return f"{start.day} {start:%B %Y}"
+    if (start.year, start.month) == (end.year, end.month):
+        return f"{start.day}–{end.day} {end:%B %Y}"
+    start_label = f"{start.day} {start:%B}" if start.year == end.year else f"{start.day} {start:%B %Y}"
+    return f"{start_label} – {end.day} {end:%B %Y}"
+
+
+def conference(event: dict, today: date) -> str:
+    start = date.fromisoformat(event["start_date"])
+    end = date.fromisoformat(event["end_date"])
+    participation = escape(event["participation"])
+    if event["status"] == "planned":
+        participation = f"Planned {participation.lower()}"
+        if today < start:
+            participation = f"<strong>Upcoming</strong> · {participation}"
+    elif event["participation"] == "Poster presentation":
+        participation = f"<strong>{participation}</strong>"
+
+    return f'''<li class="conference-item">
+      <h2 class="conference-title"><a href="{escape(event['url'], quote=True)}">{escape(event['title'])}</a></h2>
+      <p class="conference-meta">{event_dates(start, end)} · {escape(event['location'])}</p>
+      <p class="conference-meta">{escape(event['category'])} · {participation}</p>
+    </li>'''
+
+
 def render(template: Template, profile: dict, content: str, page: str, root: str) -> str:
     values = {key: escape(str(value), quote=True) for key, value in profile.items() if isinstance(value, str)}
     title = f'{profile["name"]} | {page}'
@@ -92,6 +119,7 @@ def render(template: Template, profile: dict, content: str, page: str, root: str
         portrait=portrait,
         about_current=' aria-current="page"' if page == "About" else "",
         publications_current=' aria-current="page"' if page == "Publications" else "",
+        conferences_current=' aria-current="page"' if page == "Conferences" else "",
         cv_current=' aria-current="page"' if page == "CV" else "",
         location_icon=icon("location"),
         email_icon=icon("email"),
@@ -183,6 +211,17 @@ def build(base_path: str = "") -> None:
     for paper in papers:
         (output / f'publications/{paper["id"]}.bib').write_text(bibtex(paper), encoding="utf-8")
     (output / "publications/publications.bib").write_text("\n".join(bibtex(paper) for paper in papers), encoding="utf-8")
+    events = json.loads((ROOT / "data/conferences.json").read_text(encoding="utf-8"))
+    today = date.today()
+    conference_entries = "\n".join(
+        conference(event, today) for event in sorted(events, key=lambda event: event["start_date"], reverse=True)
+    )
+    conferences = f'''<header class="page-header"><h1>Conferences and Scientific Schools</h1></header>
+      <ol class="conference-list">{conference_entries}</ol>'''
+    (output / "conferences").mkdir(exist_ok=True)
+    (output / "conferences/index.html").write_text(
+        render(template, profile, conferences, "Conferences", base_path), encoding="utf-8"
+    )
     (output / "cv").mkdir(exist_ok=True)
     education = []
     for entry in profile.get("education", []):
@@ -238,7 +277,7 @@ def build(base_path: str = "") -> None:
     # Removed source files must also disappear from the generated website.
     generated = {
         Path("index.html"), Path("404.html"), Path(".nojekyll"),
-        Path("cv/index.html"), Path("publications/index.html"),
+        Path("cv/index.html"), Path("publications/index.html"), Path("conferences/index.html"),
         Path("publications/publications.bib"),
     }
     generated.update(Path(f'publications/{paper["id"]}.bib') for paper in papers)
@@ -247,7 +286,7 @@ def build(base_path: str = "") -> None:
     for path in output.rglob("*"):
         if path.is_file() and path.relative_to(output) not in generated:
             path.unlink()
-    print(f"Built About, Publications ({len(papers)} papers) and CV in {output}")
+    print(f"Built About, Publications ({len(papers)} papers), Conferences ({len(events)} events) and CV in {output}")
 
 
 if __name__ == "__main__":

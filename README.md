@@ -99,6 +99,7 @@ The regular preview uses an empty prefix. No hostname is hard-coded into the sit
 | `data/profile.json` | English biography, education, research experience, languages and contact information |
 | `data/profile.fr.json` | French CV wording; keep its facts consistent with the English version |
 | `data/publications.json` | Shared titles, authors, journal information, DOI and arXiv identifiers |
+| `data/conferences.json` | Conference and scientific school dates, locations, participation and official links |
 | `assets/shiyi.jpg` | Supplied profile photo |
 | `assets/site.css` | Layout, typography, colors and mobile styling |
 | `templates/base.html` | Shared navigation, sidebar and footer |
@@ -109,7 +110,7 @@ The regular preview uses an empty prefix. No hostname is hard-coded into the sit
 | `.github/workflows/pages.yml` | GitHub Pages build and deployment workflow |
 | `SOURCES.md` | Content provenance and factual interpretation notes |
 
-The site has **About**, **Publications** and **CV** pages. There is no Teaching page. The CVs omit private tutoring and physics/technical skills lists, retaining Languages. Expected PhD completion is October 2027.
+The site has **About**, **Publications**, **Conferences** and **CV** pages. There is no Teaching page. The CVs omit private tutoring and physics/technical skills lists, retaining Languages. Expected PhD completion is October 2027.
 
 ## 6. Maintain the site
 
@@ -134,7 +135,7 @@ For later website updates, push changes to `main`; the workflow redeploys automa
 ## 7. Final publishing checks
 
 - The public URL belongs to Shiyi’s selected account and repository.
-- About, Publications and CV pages load, with correct active navigation.
+- About, Publications, Conferences and CV pages load, with correct active navigation.
 - The portrait and stylesheet load on desktop and mobile.
 - Both publication records, journal/arXiv links and bibliography downloads work.
 - English and French CV buttons download the correct PDFs.

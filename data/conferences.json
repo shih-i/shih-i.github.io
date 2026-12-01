@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Mathematical and Statistical Physics in the Age of Artificial Intelligence",
+    "start_date": "2027-01-06",
+    "end_date": "2027-01-08",
+    "location": "Budapest, Hungary",
+    "category": "Conference",
+    "participation": "Attendance",
+    "status": "planned",
+    "url": "https://indico.global/event/19417/"
+  },
+  {
+    "title": "Nice Conference on Nonequilibrium Statistical Physics (NICENESP 2026)",
+    "start_date": "2026-05-26",
+    "end_date": "2026-05-29",
+    "location": "Nice, France",
+    "category": "Conference",
+    "participation": "Poster presentation",
+    "status": "attended",
+    "url": "https://nicenesp.sciencesconf.org/"
+  },
+  {
+    "title": "Annual Meeting of the GDR Quantum Gases",
+    "start_date": "2025-10-15",
+    "end_date": "2025-10-17",
+    "location": "Orsay, France",
+    "category": "Conference",
+    "participation": "Attendance",
+    "status": "attended",
+    "url": "https://gdrquantumgas.sciencesconf.org/"
+  },
+  {
+    "title": "Statistical Physics and Low Dimensional Systems (SPLDS 2025)",
+    "start_date": "2025-05-21",
+    "end_date": "2025-05-23",
+    "location": "Pont-à-Mousson, France",
+    "category": "Conference",
+    "participation": "Attendance",
+    "status": "attended",
+    "url": "https://splds25.event.univ-lorraine.fr/"
+  },
+  {
+    "title": "SFT 2025 – Lectures on Statistical Field Theories (Galileo Galilei Institute)",
+    "start_date": "2025-02-03",
+    "end_date": "2025-02-14",
+    "location": "Florence, Italy",
+    "category": "Scientific school",
+    "participation": "Attendance",
+    "status": "attended",
+    "url": "https://www.ggi.infn.it/single-school.php?id=493"
+  },
+  {
+    "title": "ESQuisses Summer School 2024",
+    "start_date": "2024-06-10",
+    "end_date": "2024-06-14",
+    "location": "Porquerolles, France",
+    "category": "Scientific school",
+    "participation": "Attendance",
+    "status": "attended",
+    "url": "https://esquisses2024.sciencesconf.org/"
+  }
+]
