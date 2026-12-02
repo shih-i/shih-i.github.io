@@ -12,11 +12,13 @@ My research lies in **nonequilibrium quantum statistical physics**. I focus on *
 
 My current research concerns **density and current fluctuations** in stochastic quantum many-body systems, with the broader motivation of developing a **quantum macroscopic fluctuation theory**.
 
-More specifically, I work with the quantum symmetric simple exclusion and inclusion processes (QSSEP and QSSIP), exactly solvable models that describe stochastic quantum hopping of fermions and bosons, respectively.
+More specifically, I work with **the quantum symmetric simple exclusion and inclusion processes (QSSEP and QSSIP)**, exactly solvable models that describe stochastic quantum hopping of fermions and bosons, respectively.
 
-More recently, I have been exploring **how microscopic symmetry determines macroscopic universality**.
+I am now developing my work on **how microscopic symmetry determines macroscopic universality**.
 
-More broadly, I like to **use mathematical tools to answer physics questions** that **connect to the real world**.
+I like to **develop mathematical tools to answer physics questions** that connect to the real world.
+
+I am also experimenting with **AI-assisted research**. Mathematics and physics have long shared research questions, even when they approach them with different motivations and languages. I believe AI can help bridge that gap. This could be **the best time yet to deepen our understanding**, and human curiosity about the world remains irreplaceable. How to use AI wisely in research is still an open question.
 
 ## Keywords
 
