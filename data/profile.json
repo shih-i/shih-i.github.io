@@ -57,13 +57,14 @@
       "dates": "2020 – 2024",
       "advisors": [],
       "details": [
+        "Licence 3, Mathematics and Physics",
         "Master 1 and Master 2 ICFP, Quantum Physics track."
       ]
     },
     {
       "university": "Sorbonne Université",
       "location": "Paris, France",
-      "degree": "Licence 1 and 2, Mathematics and Physics (double major)",
+      "degree": "Licence 1 and 2, Mathematics and Physics",
       "dates": "2018 – 2020",
       "advisors": [],
       "details": []
@@ -95,7 +96,7 @@
       "description": "Modelled a Tonks–Girardeau gas and numerically simulated its density matrix in Mathematica."
     },
     {
-      "role": "Undergraduate research intern",
+      "role": "Undergraduate intern",
       "institution": "Laboratoire Kastler Brossel (LKB)",
       "location": "Paris, France",
       "dates": "Jun. – Jul. 2019",

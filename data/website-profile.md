@@ -8,15 +8,15 @@ Before my PhD, I studied physics at École Normale Supérieure in Paris, includi
 
 ## Research Interests
 
-My research lie in **nonequilibrium quantum statistical physics**, especially **How does microscopic quantum mechanics influence the macroscopic fluctuations?**
+My research lies in **nonequilibrium quantum statistical physics**. I focus on **how microscopic quantum mechanics influences macroscopic fluctuations**.
 
 My current research concerns **density and current fluctuations** in stochastic quantum many-body systems, with the broader motivation of developing a **quantum macroscopic fluctuation theory**.
 
-More specifically, I am working with Quantum symmetric simple exclusion and inclusion process (QSSEP and QSSIP), exact solvable models describing fermionic and bosonic particles undergoing stochastic quantum hopping.
+More specifically, I work with the quantum symmetric simple exclusion and inclusion processes (QSSEP and QSSIP), exactly solvable models that describe stochastic quantum hopping of fermions and bosons, respectively.
 
-Recently, I am particularly interested in **how does microscopic symmetry determine macroscopic univeralities.**
+More recently, I have been exploring **how microscopic symmetry determines macroscopic universality**.
 
-As a general interest, I like to **solve physics questions using mathematical tools**, while the physics questions themselves still have **a connection to the real world**.
+More broadly, I like to **use mathematical tools to answer physics questions** that **connect to the real world**.
 
 ## Keywords
 
