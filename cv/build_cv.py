@@ -23,6 +23,7 @@ LABELS = {
         "languages": "Languages",
         "presentations": "Conference Presentations",
         "poster": "Poster presentation",
+        "oral": "Oral presentation",
         "advisor": "Advisor",
         "advisors": "Advisors",
         "and": "and",
@@ -36,6 +37,7 @@ LABELS = {
         "languages": "Langues",
         "presentations": "Présentations en conférence",
         "poster": "Présentation d’un poster",
+        "oral": "Présentation orale",
         "advisor": "Encadrant",
         "advisors": "Encadrants",
         "and": "et",
@@ -157,16 +159,17 @@ def research_experience_section(experience, labels):
 
 
 def presentations_section(conferences, labels):
-    posters = [
+    types = {"Poster presentation": labels["poster"], "Oral presentation": labels["oral"]}
+    presentations = [
         event for event in conferences
-        if event["status"] == "attended" and event["participation"] == "Poster presentation"
+        if event["status"] == "attended" and event["participation"] in types
     ]
     entries = []
-    for event in sorted(posters, key=lambda event: event["start_date"], reverse=True):
-        entries.extend([
-            entry_heading(link(event["url"], event["title"]), event["location"]),
-            detail_line(labels["poster"]),
-        ])
+    for event in sorted(presentations, key=lambda event: event["start_date"], reverse=True):
+        presentation = types[event["participation"]]
+        if event.get("duration_minutes"):
+            presentation += f" ({event['duration_minutes']:d} min)"
+        entries.append(entry_heading(link(event["url"], event["title"]), presentation))
     return section(labels["presentations"], entries)
 
 
@@ -237,7 +240,7 @@ def main():
     document = make_document(
         profile, publications, args.language,
         conferences=conferences, website_url=site_profile.get("website_url", ""),
-        affiliation=site_profile.get("institute_short", ""),
+        affiliation=site_profile.get("institution", ""),
     )
     tex_path.write_text(document, encoding="utf-8")
     result = subprocess.run(

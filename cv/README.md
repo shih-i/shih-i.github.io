@@ -10,7 +10,7 @@ references, and conference links are clickable.
 
 Edit the shared English records in `data/profile.json`, the French profile in
 `data/profile.fr.json`, and publications in `data/publications.json`. The
-builder takes confirmed poster presentations from `data/conferences.json`.
+builder takes confirmed oral and poster presentations from `data/conferences.json`.
 Then run from the site directory:
 
 ```sh

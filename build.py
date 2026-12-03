@@ -83,19 +83,25 @@ def event_dates(start: date, end: date) -> str:
 
 
 def conference(event: dict, today: date) -> str:
-    start = date.fromisoformat(event["start_date"])
-    end = date.fromisoformat(event["end_date"])
+    start_date = event["start_date"]
+    month_only = len(start_date) == 7
+    start = date.fromisoformat(f"{start_date}-01" if month_only else start_date)
+    end = date.fromisoformat(event.get("end_date", start.isoformat()))
+    dates = f"{start:%B %Y}" if month_only else event_dates(start, end)
+    when_and_where = " · ".join(filter(None, (dates, event.get("location"))))
     participation = escape(event["participation"])
+    if event.get("duration_minutes"):
+        participation += f" ({event['duration_minutes']:d} min)"
     if event["status"] == "planned":
         participation = f"Planned {participation.lower()}"
         if today < start:
             participation = f"<strong>Upcoming</strong> · {participation}"
-    elif event["participation"] == "Poster presentation":
+    elif event["participation"] in {"Poster presentation", "Oral presentation"}:
         participation = f"<strong>{participation}</strong>"
 
     return f'''<li class="conference-item">
       <h2 class="conference-title"><a href="{escape(event['url'], quote=True)}">{escape(event['title'])}</a></h2>
-      <p class="conference-meta">{event_dates(start, end)} · {escape(event['location'])}</p>
+      <p class="conference-meta">{escape(when_and_where)}</p>
       <p class="conference-meta">{escape(event['category'])} · {participation}</p>
     </li>'''
 

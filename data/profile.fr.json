@@ -5,7 +5,6 @@
   "email": "shiyi.wei@univ-cotedazur.fr",
   "interests": [
     "Statistique hors équilibre des systèmes quantiques à plusieurs corps soumis au bruit",
-    "Grandes déviations de la densité et du courant",
     "Processus stochastiques de particules quantiques",
     "Universalité induite par les symétries",
     "Théorie des fluctuations macroscopiques en régime quantique"
@@ -17,7 +16,6 @@
       "degree": "Doctorat en physique théorique",
       "dates": "Nov. 2024 – oct. 2027 (prévu)",
       "advisors": ["Mathias Albert", "Tony Jin"],
-      "advisor_roles": ["Directeur de thèse", "Co-encadrant"],
       "details": ["Projet de thèse initial : Towards a typical theory of quantum diffusion."]
     },
     {
@@ -66,7 +64,15 @@
       "description": "Modélisation d’un gaz de Tonks–Girardeau et simulation numérique de sa matrice densité avec Mathematica."
     },
     {
-      "role": "Stagiaire de licence",
+      "role": "Stagiaire de Licence 3",
+      "institution": "Sorbonne Université",
+      "location": "Paris, France",
+      "dates": "Juin 2021",
+      "advisors": ["Sébastien Martineau", "Leticia F. Cugliandolo"],
+      "description": "Étude de travaux existants sur les modèles de percolation et sur les transitions de phase dans le modèle d’amas aléatoires de Fortuin–Kasteleyn."
+    },
+    {
+      "role": "Stagiaire de Licence 1",
       "institution": "Laboratoire Kastler Brossel (LKB)",
       "location": "Paris, France",
       "dates": "Juin – juil. 2019",

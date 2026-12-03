@@ -1,7 +1,7 @@
 \NeedsTeXFormat{LaTeX2e}
 \ProvidesPackage{simplecv}[2026/12/03 One-page academic CV layout]
 
-\RequirePackage[a4paper,top=14mm,bottom=14mm,left=17mm,right=17mm]{geometry}
+\RequirePackage[a4paper,top=12mm,bottom=12mm,left=17mm,right=17mm]{geometry}
 \RequirePackage{fontspec}
 \RequirePackage{xcolor}
 \RequirePackage{tabularx}
@@ -25,6 +25,7 @@
 \hypersetup{colorlinks=true,urlcolor=cvaccent}
 \AtBeginDocument{\color{cvink}}
 \pagestyle{empty}
+\linespread{0.97}
 \raggedbottom
 \raggedright
 \setlength{\parindent}{0pt}
@@ -39,15 +40,15 @@
 }
 
 \newcommand{\cvsection}[1]{%
-  \par\addvspace{10pt}%
+  \par\addvspace{7.5pt}%
   {\sffamily\bfseries\color{cvaccent} #1\par}%
   \vspace{2.5pt}%
   {\color{cvrule}\hrule height 0.35pt}%
-  \vspace{3pt}%
+  \vspace{2pt}%
 }
 
 \newcommand{\cventry}[2]{%
-  \par\addvspace{3pt}%
+  \par\addvspace{2pt}%
   \noindent\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{1em}}r@{}}%
     \textbf{#1} & {\sffamily\small\color{cvdetail}#2}%
   \end{tabularx}\par

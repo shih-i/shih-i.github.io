@@ -24,7 +24,6 @@
   "description": "Shiyi Wei is a PhD student in theoretical physics at Université Côte d’Azur and INPHYNI studying transport and fluctuations in noisy quantum many-body systems.",
   "interests": [
     "Nonequilibrium statistics of noisy quantum many-body systems",
-    "Large deviations of density and current",
     "Quantum stochastic particle processes",
     "Symmetry-induced universality",
     "Quantum macroscopic fluctuation theory"
@@ -49,7 +48,6 @@
       "degree": "Ph.D. in Theoretical Physics",
       "dates": "Nov. 2024 – Oct. 2027 (expected)",
       "advisors": ["Mathias Albert", "Tony Jin"],
-      "advisor_roles": ["Thesis director", "Co-supervisor"],
       "details": ["Initial thesis project: Towards a typical theory of quantum diffusion."]
     },
     {
@@ -98,7 +96,15 @@
       "description": "Modelled a Tonks–Girardeau gas and numerically simulated its density matrix in Mathematica."
     },
     {
-      "role": "Undergraduate intern",
+      "role": "Licence 3 intern",
+      "institution": "Sorbonne Université",
+      "location": "Paris, France",
+      "dates": "June 2021",
+      "advisors": ["Sébastien Martineau", "Leticia F. Cugliandolo"],
+      "description": "Studied existing work on percolation models and on phase transitions in the Fortuin–Kasteleyn random-cluster model."
+    },
+    {
+      "role": "Licence 1 intern",
       "institution": "Laboratoire Kastler Brossel (LKB)",
       "location": "Paris, France",
       "dates": "Jun. – Jul. 2019",
