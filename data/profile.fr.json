@@ -4,9 +4,10 @@
   "role": "Doctorante en physique théorique",
   "email": "shiyi.wei@univ-cotedazur.fr",
   "interests": [
-    "Dynamique hors équilibre des systèmes quantiques à plusieurs corps soumis au bruit",
+    "Statistique hors équilibre des systèmes quantiques à plusieurs corps soumis au bruit",
     "Grandes déviations de la densité et du courant",
-    "Symétries et universalité du transport à l’échelle hydrodynamique",
+    "Processus stochastiques de particules quantiques",
+    "Universalité induite par les symétries",
     "Théorie des fluctuations macroscopiques en régime quantique"
   ],
   "education": [
@@ -26,13 +27,14 @@
       "dates": "2020 – 2024",
       "advisors": [],
       "details": [
+        "Licence 3, mathématiques et physique",
         "Master 1 et Master 2 ICFP, parcours Physique quantique."
       ]
     },
     {
       "university": "Sorbonne Université",
       "location": "Paris, France",
-      "degree": "Licence 1 et 2, double majeure Mathématiques et Physique",
+      "degree": "Licence 1 et 2, mathématiques et physique",
       "dates": "2018 – 2020",
       "advisors": [],
       "details": []
@@ -45,7 +47,7 @@
       "location": "Nice, France",
       "dates": "Nov. 2024 – présent",
       "advisors": ["Mathias Albert", "Tony Jin"],
-      "description": "Étude théorique et modélisation analytique et numérique des fluctuations dans les systèmes désordonnés hors équilibre."
+      "description": "Étude des fluctuations de densité et de courant dans les systèmes quantiques stochastiques à plusieurs corps, notamment les processus quantiques symétriques d’exclusion et d’inclusion simples (QSSEP et QSSIP)."
     },
     {
       "role": "Stagiaire de Master 2",
@@ -64,7 +66,7 @@
       "description": "Modélisation d’un gaz de Tonks–Girardeau et simulation numérique de sa matrice densité avec Mathematica."
     },
     {
-      "role": "Stagiaire de Licence 1",
+      "role": "Stagiaire de licence",
       "institution": "Laboratoire Kastler Brossel (LKB)",
       "location": "Paris, France",
       "dates": "Juin – juil. 2019",

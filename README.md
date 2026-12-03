@@ -134,7 +134,7 @@ python3 cv/build_cv.py --language fr
 python3 build.py
 ```
 
-Only this optional PDF regeneration needs `latexmk`, XeLaTeX and Times New Roman. See `cv/README.md`. The finished PDFs are supplied, so a machine without LaTeX can still preview, publish and make website-only changes. Do not silently substitute a different CV font to work around a missing local font.
+Only PDF regeneration needs `latexmk`, XeLaTeX and the TeX Gyre OpenType fonts. See `cv/README.md`. The finished PDFs are supplied, so a machine without LaTeX can still preview, publish and make website-only changes.
 
 After regenerating the PDFs, inspect both languages and check their downloads. Commit the PDFs under `files/`; temporary PDFs and LaTeX logs under `cv/` are ignored.
 

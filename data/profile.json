@@ -11,6 +11,7 @@
   "group_url": "https://sites.google.com/view/inphyni-theoretical-physics/",
   "location": "Nice, France",
   "email": "shiyi.wei@univ-cotedazur.fr",
+  "website_url": "https://shih-i.github.io/",
   "office": "2-4",
   "postal_address": [
     "Institut de Physique de Nice (INPHYNI)",
@@ -22,9 +23,10 @@
   "photo_alt": "Portrait of Shiyi Wei outdoors",
   "description": "Shiyi Wei is a PhD student in theoretical physics at Université Côte d’Azur and INPHYNI studying transport and fluctuations in noisy quantum many-body systems.",
   "interests": [
-    "Nonequilibrium dynamics of noisy quantum many-body systems",
+    "Nonequilibrium statistics of noisy quantum many-body systems",
     "Large deviations of density and current",
-    "Symmetry and universality in hydrodynamic transport",
+    "Quantum stochastic particle processes",
+    "Symmetry-induced universality",
     "Quantum macroscopic fluctuation theory"
   ],
   "outside_physics": {
@@ -77,7 +79,7 @@
       "location": "Nice, France",
       "dates": "Nov. 2024 – present",
       "advisors": ["Mathias Albert", "Tony Jin"],
-      "description": "Theoretical study and analytical and numerical modelling of fluctuations in nonequilibrium disordered systems."
+      "description": "Density and current fluctuations in stochastic quantum many-body systems, including the quantum symmetric simple exclusion and inclusion processes (QSSEP and QSSIP)."
     },
     {
       "role": "Master 2 research intern",

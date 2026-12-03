@@ -10,14 +10,14 @@ Verified on 8 November 2026. This is a completed local website prepared for hand
 - The research group identifies her as a PhD student at Université Côte d’Azur, with supervisors **Tony Jin and Mathias Albert**: <https://sites.google.com/view/inphyni-theoretical-physics/people>.
 - Institute overview and institutional affiliation: <https://inphyni.univ-cotedazur.eu/>.
 
-The biography draws on these records, the supplied research proposal and the two papers. The research-interest list reflects Shiyi’s November 2026 description of the questions she wants to pursue. The CV uses only these verified or user-supplied facts, in the supplied academic LaTeX style. Search results belonging to the computer scientist with the same name at UT Dallas were excluded.
+The biography draws on these records, the supplied research proposal and the two papers. The research-interest list reflects Shiyi’s November 2026 description of the questions she wants to pursue. The one-page academic CV uses the verified and user-supplied records below. Search results belonging to the computer scientist with the same name at UT Dallas were excluded.
 
 ## User-supplied academic CV
 
 Source: `CVDoctorantUCA(1).pdf`, one page, supplied privately during preparation. The original is not included or required at runtime. This historical document provides factual background; its application-specific heading is not part of the new website or CV.
 
 - PhD in theoretical physics at Université Côte d’Azur, Nice: education listed as 2024–present; doctoral research explicitly begins in **November 2024**. The source does not give a completion date; the user subsequently supplied **October 2027 (expected)**, which is now included in both CVs and the website’s Education section.
-- **Diplôme de l’École Normale Supérieure**, Paris, **2020–2024**. The displayed curriculum includes Master 1 and Master 2 ICFP (Quantum Physics track), as selected for the final CV. No individual year is assigned to these components without a source.
+- **Diplôme de l’École Normale Supérieure**, Paris, **2020–2024**. The displayed curriculum includes Licence 3 in mathematics and physics, added in Shiyi’s December 2026 profile update, and Master 1 and Master 2 ICFP (Quantum Physics track).
 - **Licence 1 and 2**, double major in Mathematics and Physics, Sorbonne Université, Paris, **2018–2020**. These are the first two undergraduate years; the website does not describe this as a completed bachelor’s degree at Sorbonne.
 - Master 2 internship at INPHYNI, Nice, **April–June 2024**, supervised by Mathias Albert and Tony Jin: current cumulants in QSSEP using Lindblad and quantum Itô methods.
 - Master 1 internship at LPMMC (CNRS), Grenoble, **February–July 2022**, supervised by Anna Minguzzi: Tonks–Girardeau gas and density-matrix simulations in Mathematica.
@@ -38,7 +38,9 @@ Source: `Projet de thèse.pdf`, four pages, supplied privately as an early PhD d
 
 The proposal provides the scientific background for the account of the doctorate. The reference PDFs have not been copied into the public website output.
 
-## French CV
+## Academic CVs
+
+The doctoral research description follows Shiyi’s public research profile and the two published papers. The NICENESP 2026 poster presentation comes from the supplied conference record. [Conference listing](https://nicenesp.sciencesconf.org/).
 
 The French CV is generated from `data/profile.fr.json`. Its factual education and research records match the English version, using the supplied French CV and proposal for terminology. Both language versions retain the original published article titles and the same author order and publication metadata. The French version follows the same exclusions: no private tutoring and no physics or technical skills section; only Langues is retained from Compétences.
 

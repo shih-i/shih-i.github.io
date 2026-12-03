@@ -1,13 +1,16 @@
 # Academic CV
 
-The CV uses the supplied academic CV's original `simplecv.sty`, US Letter paper,
-10-point Times New Roman, and MidnightBlue headings. The PDF contains Shiyi's
-research interests, education, publications, research experience, and languages.
+The English and French CVs use an A4 single-column layout with 11-point body
+text, TeX Gyre Pagella and Heros, and right-aligned dates. Publications appear
+after the research interests, followed by education, research experience,
+conference presentations, and languages. The contact links, DOI and arXiv
+references, and conference links are clickable.
 
 ## Update and build
 
-Edit the website's shared English records in `data/profile.json`, the French
-profile in `data/profile.fr.json`, and publications in `data/publications.json`.
+Edit the shared English records in `data/profile.json`, the French profile in
+`data/profile.fr.json`, and publications in `data/publications.json`. The
+builder takes confirmed poster presentations from `data/conferences.json`.
 Then run from the site directory:
 
 ```sh
@@ -23,10 +26,9 @@ their original form in both versions. Do not edit the generated TeX files
 directly. Rebuild the website after rebuilding the PDFs so the downloads in
 `dist/` are refreshed.
 
-Requirements: Python 3, `latexmk`, XeLaTeX, and the Times New Roman font. No Python
-packages are required. The build stops on TeX errors, overflowing boxes, or missing
-characters. The original style may report that Times New Roman has no small-caps
-variant; it uses the regular face for section headings, matching the reference.
+Build with Python 3, `latexmk`, XeLaTeX, and the TeX Gyre OpenType fonts. The
+builder checks for TeX errors, overflowing boxes, missing glyphs, and a single
+page before replacing the downloadable PDF.
 
 Education records contain `university`, `location`, `degree`, `dates`, an
 `advisors` list, and optional `details`. An optional `advisor_roles` list supplies
@@ -50,5 +52,6 @@ pdftoppm -png -r 140 files/shiyi-wei-cv.pdf /tmp/shiyi-cv-preview/page
 pdftoppm -png -r 140 files/shiyi-wei-cv-fr.pdf /tmp/shiyi-cv-preview/page-fr
 ```
 
-Check for clipping, unwanted page breaks, and incorrect characters. The layout
-can grow naturally when more verified education or other content is added.
+Check for clipping and incorrect characters. If new content makes the CV exceed
+one page, review the length of existing entries and check both language versions
+again after editing.

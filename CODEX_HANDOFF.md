@@ -45,7 +45,7 @@ preview with Control-C when finished. If Python is installed under the command
 
 **Do not rebuild the PDFs merely to publish the site.** Both finished PDFs are
 included. GitHub Actions copies them into the website without running LaTeX.
-Future PDF edits require XeLaTeX, `latexmk`, Times New Roman and the packages used
+Future PDF edits require XeLaTeX, `latexmk`, the TeX Gyre OpenType fonts and the packages used
 by `cv/simplecv.sty`. Follow `cv/README.md` when rebuilding. Keep the English and
 French profile records consistent; published paper metadata is shared.
 
