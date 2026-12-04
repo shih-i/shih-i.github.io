@@ -14,9 +14,9 @@ My current research concerns **density and current fluctuations** in one-dimensi
 
 More specifically, I work with **the quantum symmetric simple exclusion and inclusion processes (QSSEP and QSSIP)**, exactly solvable models that describe stochastic quantum hopping of fermions and bosons, respectively, on a one-dimensional lattice.
 
-Inspired by **universal conductance fluctuations (UCF)**, I have recently been exploring **how microscopic symmetry determines macroscopic universality**.
+Inspired by **universal conductance fluctuations (UCF)**, I have recently been exploring **how microscopic symmetry determines macroscopic universality**. More precisely, I'm looking for the symmetry-dependent universality of the quantum correction beyond typicality.
 
-More broadly, I like to **develop mathematical tools to answer physics questions** that connect to the real world.
+More broadly, I like to **develop mathematical tools to answer physics questions** without losing the connection to the real world. My scientific destination is to understand physical phenomena. Mathematical structures are a beautiful and powerful route to that understanding.
 
 I am also experimenting with **AI-assisted research**. Mathematics and physics have long shared research questions, even when they approach them with different motivations and languages. I believe AI can help bridge that gap. This could be **the best time yet to deepen our understanding**, and human curiosity about the world remains irreplaceable. How to use AI wisely in research is still an open question.
 
